@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmileCare Dental — AI Voice Receptionist</title>
+    <meta name="description" content="SmileCare Dental AI Voice Receptionist — Book, cancel, or reschedule dental appointments with your voice.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app">
+        <div class="card" id="main-card">
+
+            <!-- Header -->
+            <div class="header">
+                <div class="logo-icon">🦷</div>
+                <div class="header-text">
+                    <div class="header-title">SmileCare AI</div>
+                    <div class="header-sub">Voice AI Receptionist</div>
+                </div>
+            </div>
+
+            <!-- Status row -->
+            <div class="status-row">
+                <div class="status-pill" id="status" style="">
+                    <div class="status-dot"></div>
+                    <span id="status-text">Disconnected</span>
+                </div>
+                <div id="duration-display">00:00</div>
+            </div>
+
+            <!-- Mic button -->
+            <div class="mic-section">
+                <div class="mic-ring-outer" id="mic-ring">
+                    <button id="call-button" aria-label="Start call">🎤</button>
+                </div>
+                <div class="call-label" id="call-label">Tap to call Sara</div>
+            </div>
+
+            <!-- Waveform -->
+            <div class="waveform-container idle" id="waveform">
+                <!-- bars injected by JS -->
+            </div>
+
+            <!-- Transcript -->
+            <div>
+                <div class="transcript-header">
+                    <div class="transcript-label">Live Transcript</div>
+                </div>
+                <div id="transcript">
+                    <div class="transcript-empty" id="transcript-empty">
+                        <div class="transcript-empty-icon">💬</div>
+                        <div class="transcript-empty-text">Your conversation with Sara will appear here.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="info-bar">
+                <span>🔒</span>
+                <span>Secure connection &bull; SmileCare Dental Clinic</span>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="/app.js?v=2"></script>
+    <script src="ui.js"></script>
+</body>
+</html>

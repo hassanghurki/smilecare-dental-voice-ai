@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+websockets
+python-dotenv
+pydantic-settings
+supabase
+deepgram-sdk>=3.0.0,<4.0.0
+elevenlabs
+httpx
+python-multipart
+langchain
+langchain-openai
+python-dateutil
+resend
+langgraph
+
+
